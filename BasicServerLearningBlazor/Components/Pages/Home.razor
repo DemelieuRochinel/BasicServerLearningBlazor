@@ -1,0 +1,22 @@
+﻿@page "/"
+@* @using Syncfusion.Blazor.Inputs *@
+
+<PageTitle>Home</PageTitle>
+
+<h1>Hello, world!</h1>
+
+Welcome to your new app.
+
+
+<p>Binded value in TextBox is: <b>@textValue</b></p>
+
+<SfTextBox @bind-Value="textValue"></SfTextBox>
+
+@code {
+    private string textValue { get; set; }
+
+    protected override void OnInitialized()
+    {
+        textValue = "Syncfusion Blazor";
+    }
+}
